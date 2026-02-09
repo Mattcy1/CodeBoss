@@ -1,0 +1,10 @@
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\bin\Debug\net6.0\TemplateMod.deps.json
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\bin\Debug\net6.0\TemplateMod.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\TemplateMod.csproj.AssemblyReference.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\TemplateMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\TemplateMod.AssemblyInfoInputs.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\TemplateMod.AssemblyInfo.cs
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\TemplateMod.csproj.CoreCompileInputs.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\TemplateMod.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\refint\TemplateMod.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\TestMod\obj\Debug\net6.0\ref\TemplateMod.dll

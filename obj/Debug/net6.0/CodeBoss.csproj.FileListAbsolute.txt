@@ -1,0 +1,10 @@
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\CodeBoss.csproj.AssemblyReference.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\CodeBoss.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\CodeBoss.AssemblyInfoInputs.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\CodeBoss.AssemblyInfo.cs
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\CodeBoss.csproj.CoreCompileInputs.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\bin\Debug\net6.0\CodeBoss.deps.json
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\bin\Debug\net6.0\CodeBoss.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\CodeBoss.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\refint\CodeBoss.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\CodeBoss\obj\Debug\net6.0\ref\CodeBoss.dll

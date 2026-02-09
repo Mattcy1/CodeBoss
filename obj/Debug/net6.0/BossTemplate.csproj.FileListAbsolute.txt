@@ -1,0 +1,10 @@
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\bin\Debug\net6.0\BossTemplate.deps.json
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\bin\Debug\net6.0\BossTemplate.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\BossTemplate.csproj.AssemblyReference.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\BossTemplate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\BossTemplate.AssemblyInfoInputs.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\BossTemplate.AssemblyInfo.cs
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\BossTemplate.csproj.CoreCompileInputs.cache
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\BossTemplate.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\refint\BossTemplate.dll
+C:\Users\matth\Documents\BTD6 Mod Sources\BossAPI\obj\Debug\net6.0\ref\BossTemplate.dll
